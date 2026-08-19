@@ -12,14 +12,6 @@ export const profile = {
     'I build web applications that save businesses hundreds of hours — and keep them running for the people who use them every day.',
   location: 'Remote — I work in your timezone',
   availability: 'Available for new projects',
-
-  // TODO: replace these placeholders with your real links before publishing
-  email: 'you@yourdomain.com',
-  socials: [
-    { label: 'GitHub', href: 'https://github.com/your-handle' },
-    { label: 'LinkedIn', href: 'https://linkedin.com/in/your-handle' },
-    { label: 'Upwork', href: '#' },
-  ],
 }
 
 export const stats = [

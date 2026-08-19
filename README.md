@@ -19,7 +19,7 @@ Change the text there and every section updates — you should rarely need to to
 
 | What | Where |
 | --- | --- |
-| Name, tagline, email, social links | `profile` in `src/data/content.js` |
+| Name, tagline, availability, location | `profile` in `src/data/content.js` |
 | Rotating words in the headline | `profile.roles` |
 | The four stat counters | `stats` |
 | About paragraphs + checklist | `about` |
@@ -32,9 +32,9 @@ Change the text there and every section updates — you should rarely need to to
 
 ### Before you publish
 
-`profile.email` and `profile.socials` in `src/data/content.js` are **placeholders**
-(`you@yourdomain.com`, `github.com/your-handle`). Swap in your real details — those feed the
-contact buttons and the footer.
+The contact section is copy-only — there are no email or social links on the site. If you
+want a contact button back, add the details to `profile` in `src/data/content.js` and tell
+me which channel to wire up.
 
 ## Structure
 
